@@ -7,10 +7,10 @@ You likely got linked here as you were detected on a Domain Network with Admin R
 * Proven Ability of Keyword Usage for Premium Search Results Ranking
 * 9 Years Customer Service Experience (Both Customer & Internal Facing)
 
+
+
 My Contact Details are as follows:
 
-Robert Maehl
-
-rcmaehl+jobs@gmail.com
-
-502-354-2195 (Please leave a VM)
+* Robert Maehl
+* rcmaehl+jobs@gmail.com
+* 502-354-2195 (Please leave a VM)
